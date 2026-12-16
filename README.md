@@ -84,10 +84,10 @@ I enjoy working across the software development lifecycle — from frontend deve
 
 ## 📫 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChhenG02)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sokchheng-eng-7b7487356)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Sokchheng02)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sokchhengeng5@gmail.com)
+- GitHub: [ChhenG02](https://github.com/ChhenG02)
+- LinkedIn: [Eng Sokchheng](https://www.linkedin.com/in/sokchheng-eng-7b7487356)
+- Telegram: [@Sokchheng02](https://t.me/Sokchheng02)
+- Email: [sokchhengeng5@gmail.com](mailto:sokchhengeng5@gmail.com)
 
 ---
 
